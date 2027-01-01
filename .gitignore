@@ -7,3 +7,6 @@ client_secret*.json
 *.log
 work/
 out/
+skills/aura-reel/music/*.mp3
+skills/aura-reel/music/*.wav
+skills/aura-reel/music/*.m4a

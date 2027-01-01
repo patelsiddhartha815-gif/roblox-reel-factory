@@ -22,7 +22,7 @@ To see one film without any key or voice setup: open `skills/blender-block-anima
 | Folder | What it does |
 |---|---|
 | `guide/` | Requirements, API keys, automation, first reel, common problems |
-| `skills/` | Claude Code skills: Blender animation, editing, Instagram, voiceover, video breakdown |
+| `skills/` | Claude Code skills: Blender animation, code-only aura reels (`aura-reel`, Three.js), editing, Instagram, voiceover, video breakdown |
 | `root/ae-mcp/block-reels/` | The Blender engine, `BLOCK.md` (all lessons) and six finished reels as templates: `glow`, `flat` (stories), `zed` (aura and VFX), `dj`, `dadi2` (dance and beat), `alien` (11-second pick-up line) |
 | `root/ae-mcp/story-reels-dec/` | Scripts of those reels and the sound mix |
 | `root/apps/qwen-tts/` | Narrator voice (an invented AI voice, no real person) |
