@@ -54,7 +54,7 @@ def two(s):
 def dont(s):
     """3. Nia. One look. The mug stays still"""
     s.act('Nia',at=(0,0),yaw=0,head=(8-3*s.ramp(.3,.7),2,-3),face='flat',R=(-3,3,0),L=(-64,-12,-30),lean=1); mug(s)
-    s.camera((.3,-5.3,4.7),(0,0,4.15),lens=50,push=.12,roll=2,focus='Nia',blur=.9)
+    s.camera((.4,-7.4,4.7),(0,0,4.0),lens=46,push=.12,roll=2,focus='Nia',blur=.9)
 def check(s):
     """4. Kai sneaks a hand to the bell; the third ring lands at 80 % of the shot"""
     T=.8*s.length; q=s.ramp(.1,.55)
@@ -77,8 +77,8 @@ def mm(s):
     """6. Nia opens her eyes in slow motion: only her face"""
     o=s.ramp(.2,.9)
     s.act('Nia',at=(0,0),yaw=0,head=(10-12*o,0,-2+2*o),face='down' if s.sec<.25 else 'plain',R=(-3,3,0),L=(-64,-12,-30)); mug(s)
-    wave(s,.12+.10*s.t)
-    s.camera((.15,-3.7,4.6),(0,0,4.55),lens=54,push=.08,roll=0,focus='Nia',blur=.8)
+    wave(s,.12+.10*s.t,y=24)
+    s.camera((.15,-6.6,4.7),(0,0,4.2),lens=48,push=.08,roll=0,focus='Nia',blur=.8)
 def stands(s):
     """7. the sea stood up: low from the dock, their backs to us, the wave behind"""
     wave(s,.10+.90*ease(s.t),y=15)
@@ -102,13 +102,13 @@ def bowed(s):
 def sorry(s):
     """10. Kai, small"""
     s.act('Kai',at=(0,0),yaw=0,head=(16*s.ramp(.1,.4),0,0),face='sad',R=(-10,4,0),L=(-10,-4,0),lean=4)
-    s.camera((-.5,-5.2,3.9),(0,0,3.3),lens=48,push=.14,roll=-2,focus='Kai',blur=.9)
+    s.camera((-.5,-7.2,3.9),(0,0,3.2),lens=44,push=.14,roll=-2,focus='Kai',blur=.9)
 def tea(s):
     """11. 'Tea?' the mug goes from hand to hand: payoff of the planted mug"""
     e=s.pop(.05,.4)
     s.act('Nia',at=(1.1,0),yaw=-10,head=(0,-4,-6),face='smug' if s.sec>.3 else 'flat',R=(-84*e-3*(1-e),-3,0),L=(-5,-3,0),lean=2); h=s.poses['Nia'].hand('R'); s.place('mug',(h.x,h.y-.05,h.z-.05),(0,0,0))
     s.act('Kai',at=(-1.3,.3),yaw=16,head=(6,-4,8),face='shock',R=(-8,4,0),L=(-8,-4,0))
-    s.camera((.9,-6.6,4.3),(.3,0,3.9),lens=40,push=.10,roll=2,focus='Nia',blur=1.0)
+    s.camera((1.1,-8.6,4.5),(.2,0,3.7),lens=38,push=.10,roll=2,focus='Nia',blur=1.0)
 def four(s):
     """12. nobody near the bell and it rings a fourth time. The camera eases back to where shot 1 starts, and the bell is in the same swing as shot 1 at frame 0"""
     L=s.length; bell(s,[L-.5],amp=24); gull(s)
