@@ -141,3 +141,6 @@ def studio(width,height):
     d=bpy.data.lights.new('sun','SUN'); d.energy=4.3; d.color=(1,.83,.688); d.angle=.087; K.link(bpy.data.objects.new('sun',d),rot=V((.72,.48,-.618)).to_track_quat('-Z','Y').to_euler())
     area('key',(-4,-5,6.4),(0,0,2.7),400,5.2,(1,.74,.55)); area('fill',(2,-5,4.6),(0,0,3.2),200,4.8,(.67,.82,1),False); area('rim',(1,2.15,6.3),(0,0,3.4),380,3,(1,.68,.33),False)
     cd=bpy.data.cameras.new('camera'); cam=K.link(bpy.data.objects.new('camera',cd)); sc.camera=cam; cam.rotation_mode='QUATERNION'; cd.clip_start=.05; cd.clip_end=550; cd.sensor_fit='VERTICAL'; cd.sensor_height=36; cd.dof.use_dof=True; return cam
+# ---------- 'Three Bells' harbor (own file) ----------
+import harborset
+SETS['harbor']=harborset.harbor; PROPS.update(harborset.PROPS)
