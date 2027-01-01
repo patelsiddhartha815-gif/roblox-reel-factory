@@ -23,7 +23,7 @@ class Shot:
     def hold(s,name,side,prop,turn=(0,0,0),gap=.07):
         """stick a flat prop to the end of the hand block, its face pointing along the arm"""
         p=s.poses[name]; s.used.add(prop); o=props[prop]; o.location=p.hand(side,rig.HAND-gap/p.b.scale); o.rotation_quaternion=p.hand_turn(side)@rig.E(180,0,0)@rig.E(*turn)
-    def place(s,prop,at,rot=(0,0,0)): s.used.add(prop); props[prop].location=at; props[prop].rotation_quaternion=rig.E(*rot)
+    def place(s,prop,at,rot=(0,0,0),size=1.0): s.used.add(prop); props[prop].location=at; props[prop].rotation_quaternion=rig.E(*rot); props[prop].scale=(size,)*3
     def reach(s,name,side,target): s.poses[name].aim(side,target)
     def camera(s,pos,target,lens=45,push=.1,roll=0,focus=None,blur=1.0,shake=0):
         """eye-level portrait camera; push moves that share of the way to the target during the shot"""
@@ -40,7 +40,7 @@ class Shot:
             else: b.j['root'].location=(0,0,-150); b.j['root'].keyframe_insert('location',frame=s.f)
         for n,o in props.items():
             if n not in s.used: o.location=(0,0,-150)
-            o.keyframe_insert('location',frame=s.f); o.keyframe_insert('rotation_quaternion',frame=s.f)
+            o.keyframe_insert('location',frame=s.f); o.keyframe_insert('rotation_quaternion',frame=s.f); o.keyframe_insert('scale',frame=s.f)
 cam=world.studio(story.WIDTH,story.HEIGHT); world.SETS[setname](); bodies={n:cast.actor(n,c) for n,c in story.CAST.items()}; props={n:fn() for n,fn in world.PROPS.items()}
 for o in props.values(): o.rotation_mode='QUATERNION'
 world.worn()

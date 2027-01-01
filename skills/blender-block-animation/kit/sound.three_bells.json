@@ -1,0 +1,211 @@
+{
+ "length": 20.03,
+ "voices": [
+  {
+   "file": "sound/speech.wav",
+   "at": 0
+  }
+ ],
+ "fx": [
+  {
+   "do": "wind",
+   "at": 0,
+   "len": 20,
+   "gain": 0.07
+  },
+  {
+   "do": "ring",
+   "at": 0.0,
+   "len": 2.4,
+   "freq": 196,
+   "gain": 0.7,
+   "echo": 0.25
+  },
+  {
+   "do": "hit",
+   "at": 0.0,
+   "gain": 0.5
+  },
+  {
+   "do": "ring",
+   "at": 1.7,
+   "len": 2.6,
+   "freq": 196,
+   "gain": 0.8,
+   "echo": 0.25
+  },
+  {
+   "do": "hit",
+   "at": 1.7,
+   "gain": 0.55
+  },
+  {
+   "do": "cloth",
+   "at": 3.6,
+   "gain": 0.14
+  },
+  {
+   "do": "cloth",
+   "at": 4.9,
+   "gain": 0.12
+  },
+  {
+   "do": "cloth",
+   "at": 6.2,
+   "gain": 0.2
+  },
+  {
+   "do": "whoosh",
+   "at": 7.05,
+   "len": 0.45,
+   "gain": 0.45
+  },
+  {
+   "do": "ring",
+   "at": 7.23,
+   "len": 2.2,
+   "freq": 196,
+   "gain": 0.5,
+   "echo": 0.25
+  },
+  {
+   "do": "hit",
+   "at": 7.5,
+   "gain": 0.9
+  },
+  {
+   "do": "boom",
+   "at": 7.5,
+   "gain": 0.95
+  },
+  {
+   "do": "ring",
+   "at": 7.5,
+   "len": 4.6,
+   "freq": 196,
+   "gain": 0.75,
+   "echo": 0.3
+  },
+  {
+   "do": "pop",
+   "at": 7.58,
+   "gain": 0.3
+  },
+  {
+   "do": "heart",
+   "at": 8.95,
+   "gain": 0.5,
+   "dry": true
+  },
+  {
+   "do": "heart",
+   "at": 9.55,
+   "gain": 0.56,
+   "dry": true
+  },
+  {
+   "do": "riser",
+   "at": 9.8,
+   "len": 1.1,
+   "gain": 0.38,
+   "dry": true
+  },
+  {
+   "do": "boom",
+   "at": 10.9,
+   "gain": 1.0
+  },
+  {
+   "do": "sparkle",
+   "at": 10.9,
+   "len": 1.2,
+   "gain": 0.4
+  },
+  {
+   "do": "whoosh",
+   "at": 10.9,
+   "len": 1.1,
+   "gain": 0.55
+  },
+  {
+   "do": "rumble",
+   "at": 10.95,
+   "len": 3.0,
+   "gain": 0.72
+  },
+  {
+   "do": "pop",
+   "at": 12.77,
+   "gain": 0.35,
+   "dry": true
+  },
+  {
+   "do": "wind",
+   "at": 13.0,
+   "len": 3.0,
+   "gain": 0.3
+  },
+  {
+   "do": "crash",
+   "at": 14.0,
+   "len": 1.6,
+   "gain": 0.5
+  },
+  {
+   "do": "boom",
+   "at": 14.3,
+   "len": 1.2,
+   "gain": 0.4
+  },
+  {
+   "do": "cloth",
+   "at": 15.7,
+   "gain": 0.14
+  },
+  {
+   "do": "cloth",
+   "at": 16.9,
+   "gain": 0.16
+  },
+  {
+   "do": "pop",
+   "at": 17.05,
+   "gain": 0.3,
+   "dry": true
+  },
+  {
+   "do": "heart",
+   "at": 18.35,
+   "gain": 0.5,
+   "dry": true
+  },
+  {
+   "do": "riser",
+   "at": 18.3,
+   "len": 1.2,
+   "gain": 0.3,
+   "dry": true
+  },
+  {
+   "do": "ring",
+   "at": 19.53,
+   "len": 2.4,
+   "freq": 196,
+   "gain": 0.85,
+   "echo": 0.25
+  },
+  {
+   "do": "hit",
+   "at": 19.53,
+   "gain": 0.6
+  }
+ ],
+ "music": {
+  "hits": [
+   7.5,
+   10.9
+  ],
+  "open": 0.4,
+  "gain": 1.0
+ }
+}
