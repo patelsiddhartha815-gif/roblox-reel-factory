@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+ig.json
+yt.json
+client_secret*.json
+.env
+*.log
+work/
+out/

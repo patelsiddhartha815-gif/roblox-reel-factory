@@ -1,0 +1,3 @@
+"""python pre.py <reel> [shot ..]: builds and poses only (no GPU), frames chosen like run.py prev; then `python run.py still <frames>` with work/pre.txt"""
+import sys,os,time; d=sys.argv[1]; os.chdir(f'{ROOT}/ae-mcp/block-reels/{d}'); sys.path.insert(0,'.'); sys.path.append('{ROOT}/tools'); import fullspeed; fullspeed.on(); import run
+C=[c for c in run.cuts() if len(sys.argv)<3 or str(c['i']) in sys.argv[2:]]; n=[f for c in C for f in (c['a']+max(2,int((c['b']-c['a'])*.12)),c['a']+int((c['b']-c['a'])*.80))]; os.environ['ONLY']=','.join(map(str,n)); open('work/pre.txt','w').write(' '.join(map(str,n))); t=time.time(); run.scene(False,sorted({c['set'] for c in C})); print('PRE END',d,round(time.time()-t))

@@ -1,0 +1,10 @@
+{
+  "_comment": "Weights are ratios, not percentages. Edit freely; ig.py calendar keeps the mix over the whole run.",
+  "pillars": [
+    { "name": "showcase",   "weight": 3, "format": "reel",     "prompt": "A finished edit (own work or a client's, if the portfolio clause allows), best 15–30 s, strongest frame first." },
+    { "name": "breakdown",  "weight": 2, "format": "reel",     "prompt": "Before → after, or how one effect was built (beat-sync, glass type, 3D). Real project files only." },
+    { "name": "tip",        "weight": 2, "format": "carousel", "prompt": "One editing lesson from lessons.md, one point per slide, saveable." },
+    { "name": "process",    "weight": 1, "format": "reel",     "prompt": "Timelapse / screen capture of a real session, with the decision that mattered." },
+    { "name": "result",     "weight": 1, "format": "carousel", "prompt": "Client result with real numbers they agreed to share; every number traceable." }
+  ]
+}

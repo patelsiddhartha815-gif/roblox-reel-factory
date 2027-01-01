@@ -1,0 +1,2 @@
+"""python st.py <reel>: stills of the pre.py frames on the INTEL chip at 40 % (while the NVIDIA card is busy with the voice) -> work/still.jpg"""
+import sys,os,time; d=sys.argv[1]; os.chdir(f'{ROOT}/ae-mcp/block-reels/{d}'); os.environ.update(INTEL='1',PCT=os.environ.get('PCT','40')); sys.path.insert(0,'.'); import run; t=time.time(); run.still(*(sys.argv[2:] or open('work/pre.txt').read().split())); print('ST END',d,round(time.time()-t))

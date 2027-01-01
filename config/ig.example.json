@@ -1,0 +1,5 @@
+{
+ "token": "PUT_YOUR_INSTAGRAM_TOKEN_HERE",
+ "ig_user_id": "PUT_YOUR_IG_USER_ID_HERE",
+ "host": "graph.facebook.com"
+}

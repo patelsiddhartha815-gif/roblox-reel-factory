@@ -1,0 +1,10 @@
+numpy
+scipy
+pillow
+opencv-python
+soundfile
+librosa
+edge-tts
+yt-dlp
+google-api-python-client
+google-auth-oauthlib
